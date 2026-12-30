@@ -4,7 +4,7 @@
 
 ### Frontend & Mobile Developer
 
-**React · Next.js · TypeScript · React Native · Go**
+**React · Next.js · TypeScript · React Native**
 
 Building production web and mobile applications, with 3.5+ years of commercial experience.
 
@@ -17,12 +17,12 @@ Building production web and mobile applications, with 3.5+ years of commercial e
 
 ## About me
 
-I'm a frontend-focused developer working across web, iOS and Android. My core expertise is React, Next.js, TypeScript and React Native, complemented by hands-on Go and PostgreSQL experience.
+I'm a frontend-focused developer working across web, iOS and Android. My core expertise is React, Next.js, TypeScript and React Native. I also contribute to backend features using AI-assisted development with Go and PostgreSQL.
 
 - Building complex, data-driven CRM applications and production mobile apps.
 - Developing real-time communication, dynamic forms, document workflows and e-signature features.
 - Integrating native mobile capabilities, maintaining iOS and Android builds, and supporting production releases.
-- Contributing to backend APIs and database changes, using AI-assisted tools as part of my development workflow.
+- Contributing to backend APIs and database changes through AI-assisted development with Claude Code and OpenAI Codex.
 
 ## Tech stack
 
@@ -58,14 +58,18 @@ Zustand · TanStack Table · Axios · Yup
 
 React Navigation · Reanimated · Gesture Handler · FlashList · MMKV · Expo Audio · Notifee · Xcode · Android Studio
 
-### Backend & integrations
+### APIs & integrations
+
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+REST APIs · WebSocket · AWS S3 · Node.js
+
+### Additional experience — AI-assisted backend development
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
-REST APIs · WebSocket · SQL · GORM · Database migrations · Role-based access control · AWS S3
+Contributions to existing Go services, GORM models, SQL migrations, feature flags and access controls using AI-assisted tools. My primary specialization remains frontend and mobile development.
 
 ### Testing & development tools
 
@@ -77,7 +81,7 @@ REST APIs · WebSocket · SQL · GORM · Database migrations · Role-based acces
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Codex](https://img.shields.io/badge/OpenAI_Codex-111827?style=flat-square&logo=openai&logoColor=white)
 
-React Testing Library · Go tests · ESLint · Prettier · Linear · Jira
+React Testing Library · ESLint · Prettier · Linear · Jira
 
 ---
 
@@ -87,7 +91,7 @@ React Testing Library · Go tests · ESLint · Prettier · Linear · Jira
 | :--- | :--- |
 | **Web applications** | CRM platforms, call center interfaces, dynamic forms, drag-and-drop editors, PDF field placement, e-signatures and workflow tools |
 | **Mobile applications** | Real-time chat, audio messaging, push notifications, onboarding, document sharing, native builds and app store releases |
-| **Backend contributions** | Go REST APIs, GORM models, PostgreSQL migrations, feature flags and access controls |
+| **AI-assisted backend contributions** | Contributions to Go REST APIs, GORM models, PostgreSQL migrations, feature flags and access controls |
 
 Commercial experience across LegalTech, healthcare, retail, sales automation and social networking.
 
